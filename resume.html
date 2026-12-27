@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="./favicon-resume.svg">
+<title>Ray｜個人履歷</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0 auto 48px; max-width:990px; padding:0 16px; background:#edf2f2; color:#344754; font:15px/1.65 system-ui,"Microsoft JhengHei",sans-serif }
+a { color:#076960; text-underline-offset:4px }
+a:hover { color:#102939 }
+nav,header,h3 { display:flex; align-items:center; justify-content:space-between; gap:10px }
+nav { padding:20px 0; font-weight:600 }
+button { font:inherit; border:none; background:#105953; color:white; padding:8px 16px; border-radius:6px; cursor:pointer }
+main { background:white; padding:42px 5%; border-top:6px solid #105953; box-shadow:0 8px 32px #183b4310 }
+header { border-bottom:1px solid #b6caca; padding-bottom:24px }
+img { width:106px; height:124px; object-fit:cover; border-radius:5px }
+h1,h3,b { color:#132f40 }
+h1 { margin:0; font-size:54px; line-height:1.15 }
+strong { color:#076960; letter-spacing:.18em; font-size:12px }
+header p { font-size:18px; margin:6px 0 0 }
+.columns { display:grid; grid-template-columns:30% 1fr; gap:5% }
+h2 { font-size:18px; letter-spacing:.09em; color:#105953; margin:21px 0 9px; padding-bottom:4px; border-bottom:1px solid #d6e2e2 }
+h3 { flex-wrap:wrap; font-size:16px; margin:0; gap:0 8px }
+p { margin:0 0 10px }
+small { font-size:13px; font-weight:400; color:#506674 }
+article { margin-bottom:11px; break-inside:avoid }
+article p { margin:2px 0 }
+ul { list-style:none; padding:0; margin:0 }
+li { display:grid; grid-template-columns:1fr auto; gap:10px; padding:5px 0; border-bottom:1px dotted #ccdada; align-items:center }
+li small { display:block }
+@media screen and (max-width:760px) {
+ .columns { display:block }
+ main { padding:24px 6% }
+ img { width:78px; height:96px }
+ header p { font-size:15px }
+ h1 { font-size:40px }
+}
+@page { size:A4; margin:12mm }
+@media print {
+ nav { display:none }
+ body,main { margin:0; padding:0; background:white; box-shadow:none }
+ body { font-size:9pt; line-height:1.45 }
+ header { padding:10px 0 }
+ img { width:68px; height:80px }
+ h1 { font-size:30pt }
+ h2 { font-size:12pt; margin:10px 0 5px }
+ h3,header p { font-size:10pt }
+ small,strong { font-size:8pt }
+ article,p { margin-bottom:6px }
+ li { padding:2px 0 }
+ a { text-decoration:none }
+}
+</style>
+</head>
+<body>
+<nav><a href="index.html">← 個人首頁</a><button onclick="window.print()">列印／另存 PDF</button></nav>
+<main>
+<header>
+  <div><strong>個人履歷</strong><h1>Ray</h1><p>淡江大學資訊工程學系學生 · C++ 與 Web 開發</p></div>
+  <img src="IMG_3222.jpeg" alt="Ray">
+</header>
+<div class="columns">
+<aside>
+  <h2>聯絡方式</h2>
+  <a href="mailto:raylin070418@gmail.com">raylin070418@gmail.com</a><br>
+  <a href="https://github.com/yanruray">GitHub</a> · <a href="https://www.instagram.com/confucianism18/">Instagram</a> · <a href="https://discordapp.com/users/989135882428768326">Discord</a>
+  <h2>學歷</h2>
+  <p><b>淡江大學</b><br>資訊工程學系<br><small>2025.09 – 至今</small></p>
+  <p><b>新北市立三重高級中學</b><br>高中部<br><small>2022.08 – 2025.06</small></p>
+  <a href="1151schedule.html">115 學年度第一學期課表</a>
+  <h2>技術</h2>
+  <p>C++、HTML5、JavaScript、Tailwind CSS、Discord API、GitHub Pages、動態 DNS</p>
+  <h2>證照</h2>
+  <a href="https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-expert-m365-apps/"><b>MOS Excel Expert</b><br>Microsoft 365 Apps</a>
+  <p><small>有效至 2031/12/16</small></p>
+  <p>涵蓋活頁簿設定、資料格式、進階公式、巨集及圖表管理。可用於標示預算超支、追蹤庫存與自動整理每月報表。</p>
+  <h2>語言能力</h2>
+  中文（母語）<br>英文（尚未考取 TOEIC）
+  <h2>個人特質與興趣</h2>
+  <p><a href="mbti.html">INFJ-T 提倡者 · Advocate</a><br>洞察力強、理想主義</p>
+  喜歡的遊戲包括 Valorant（特戰英豪）、Minecraft（當個創世神）與雀魂（Mahjong Soul）。
+</aside>
+<div>
+  <h2>關於我</h2>
+  <p>我喜歡從校園和社團的日常需求出發，開發設備借還、請假簽核與互動測驗等工具。目前持續學習 C++ 與網頁開發，探索新技術在實際專案中的應用。</p>
+  <h2>專案作品</h2>
+  <article>
+    <h3>校園資產管理系統 <small><a href="https://yanruray.github.io/SchoolAsset/">網站</a> · <a href="https://github.com/yanruray/SchoolAsset">GitHub</a></small></h3>
+    <p>建置設備清冊，追蹤借還紀錄與在庫、外借、維修狀態。支援手機和桌面查詢，以靜態網頁部署於 GitHub Pages。</p>
+    <small>HTML5 · Tailwind CSS · JavaScript</small>
+  </article>
+  <article>
+    <h3>新創 MBTI 人格測試 <small><a href="https://yanruray.github.io/Startup_Club_MBTI_Interactive/">網站</a> · <a href="https://github.com/yanruray/Startup_Club_MBTI_Interactive">GitHub</a></small></h3>
+    <p>為淡江大學新創社設計情境測驗，顯示作答進度並即時計算各維度分數，產生可一鍵分享的個人特質卡。</p>
+    <small>Tailwind CSS · JavaScript · 互動介面設計</small>
+  </article>
+  <article>
+    <h3>請假系統 <small><a href="http://leaverequest.yanru0418.dpdns.org/">網站</a> · <a href="https://github.com/yanruray/LeaveRequest">GitHub</a></small></h3>
+    <p>串接線上申請、假別與時數計算、佐證資料、簽核和差勤紀錄查詢。自架伺服器並設定動態 DNS。</p>
+    <small>全端開發 · 資料庫 · 伺服器部署</small>
+  </article>
+  <article>
+    <h3>Discord 機器人 <small><a href="https://github.com/yanruray/DiscordChat">GitHub</a></small></h3>
+    <p>透過非同步事件監聽實作關鍵字回覆與斜線指令，支援工具查詢、社群自動化管理、連線處理及權限控管。</p>
+    <small>Discord API · 事件驅動架構 · 開源專案</small>
+  </article>
+  <a href="portfolio.html">查看完整作品集 →</a>
+  <h2>社團經歷</h2>
+  <article><h3>淡江大學新創社 <small>2026.08.05 – 至今</small></h3>人資與 AI 部部長</article>
+  <article><h3>新北市立三重高級中學模擬聯合國社 <small>2023.09 – 2024.06</small></h3>副社長、網管、文書</article>
+  <h2>競賽經歷</h2>
+  <ul>
+    <li><div>和泰 AI 黑客松<small>2026</small></div>未得名</li>
+    <li><div>校內國語文競賽・閩南語朗讀組<small>112 學年度第一學期</small></div><b>第三名</b></li>
+    <li><div>金象盃全國大數據實務能力競賽・全國決賽<small>2023 · 高中職組</small></div><b>佳作</b></li>
+    <li><div>高中部數學科學藝競賽<small>111 學年度第二學期</small></div><b>第六名</b></li>
+    <li><div>金象盃全國大數據實務能力競賽・北區初賽<small>2022 · 高中職組</small></div><b>佳作</b></li>
+    <li><div>校內國語文競賽・閩南語朗讀組<small>111 學年度第一學期</small></div><b>佳作</b></li>
+  </ul>
+</div>
+</div>
+</main>
+</body>
+</html>
