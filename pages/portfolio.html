@@ -81,7 +81,7 @@
                 </a>
                 <p class="text-sm font-semibold text-brand-500 tracking-wider uppercase mb-1">Portfolio & Projects</p>
                 <h1 class="text-3xl sm:text-4xl font-bold text-gradient tracking-tight">作品集與專案展覽</h1>
-                <p class="text-sm text-gray-500 mt-1">展示個人實作的 Web 系統、互動應用與 Discord 機器人專案</p>
+                <p class="text-sm text-gray-500 mt-1">從教室裡的多裝置投影到社團活動，這五件作品記錄了我如何用程式解決日常問題、設計互動體驗。</p>
             </div>
 
             <!-- GitHub 捷徑按鈕 -->
@@ -93,10 +93,60 @@
             </div>
         </header>
 
-        <!-- Bento Grid 佈局 (4 個精選專案) -->
+        <!-- Bento Grid 佈局 (5 個精選專案) -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6 auto-rows-max">
 
-            <!-- 專案 1：校園資產管理系統 -->
+            <!-- 專案 1：AirPlay Tools -->
+            <div class="bento-card p-8 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-start justify-between mb-5">
+                        <div class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center shadow-sm">
+                            <i class="fa-solid fa-display text-xl"></i>
+                        </div>
+                        <span class="px-3 py-1 text-xs font-bold rounded-full bg-emerald-50 text-emerald-600 border border-emerald-100 flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                            Windows 桌面應用
+                        </span>
+                    </div>
+
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">AirPlay Tools</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                        課堂上，老師可以把不同小組的解題過程投到同一台 Windows 電腦上，讓全班並排比較。
+                    </p>
+
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-start gap-2.5 text-xs text-gray-600">
+                            <i class="fa-solid fa-check text-brand-500 mt-0.5"></i>
+                            <span>透過區域網路接收 iPhone 和 iPad 的 AirPlay 畫面</span>
+                        </div>
+                        <div class="flex items-start gap-2.5 text-xs text-gray-600">
+                            <i class="fa-solid fa-check text-brand-500 mt-0.5"></i>
+                            <span>最多同時顯示四台裝置的畫面</span>
+                        </div>
+                        <div class="flex items-start gap-2.5 text-xs text-gray-600">
+                            <i class="fa-solid fa-check text-brand-500 mt-0.5"></i>
+                            <span>依連線台數自動切換單畫面、左右分割或四分割</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-100 mb-6">
+                        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-brand-50 text-brand-700 border border-brand-100">AirPlay</span>
+                        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-gray-50 text-gray-700 border border-gray-100">C#</span>
+                        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-gray-50 text-gray-700 border border-gray-100">.NET 10</span>
+                        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-gray-50 text-gray-700 border border-gray-100">WPF</span>
+                    </div>
+
+                    <div class="flex gap-3">
+                        <a href="https://github.com/yanruray/airplay-tools" target="_blank" class="w-full py-2.5 px-4 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 text-xs font-semibold flex items-center justify-center gap-2 transition-all">
+                            <i class="fa-brands fa-github"></i> GitHub 倉庫
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 專案 2：校園資產管理系統 -->
             <div class="bento-card p-8 flex flex-col justify-between">
                 <div>
                     <div class="flex items-start justify-between mb-5">
@@ -105,37 +155,37 @@
                         </div>
                         <span class="px-3 py-1 text-xs font-bold rounded-full bg-emerald-50 text-emerald-600 border border-emerald-100 flex items-center gap-1.5">
                             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                            運行中 (Live)
+                            線上系統
                         </span>
                     </div>
 
                     <h3 class="text-2xl font-bold text-gray-900 mb-2">校園資產管理系統</h3>
                     <p class="text-sm text-gray-600 leading-relaxed mb-6">
-                        針對校園與組織設備所規劃之資產管理系統。提供清晰直觀的資產清冊檢視、借調歸還追蹤與庫存狀態管理，大幅降低資產盤點成本與遺失風險。
+                        管理人員可以在同一份清冊核對設備去向與耗材數量。登記借還時，系統會同步更新庫存。
                     </p>
 
                     <div class="space-y-3 mb-6">
                         <div class="flex items-start gap-2.5 text-xs text-gray-600">
                             <i class="fa-solid fa-check text-brand-500 mt-0.5"></i>
-                            <span>設備資產登記與狀態標註（在庫/外借/維修中）</span>
+                            <span>自訂設備類別，分開管理設備與耗材</span>
                         </div>
                         <div class="flex items-start gap-2.5 text-xs text-gray-600">
                             <i class="fa-solid fa-check text-brand-500 mt-0.5"></i>
-                            <span>響應式管理介面，支援手機與桌面端即時查詢</span>
+                            <span>支援 Google 登入，以 Firestore 儲存資料</span>
                         </div>
                         <div class="flex items-start gap-2.5 text-xs text-gray-600">
                             <i class="fa-solid fa-check text-brand-500 mt-0.5"></i>
-                            <span>純靜態輕量架構，高相容性且直接部署於 GitHub Pages</span>
+                            <span>網路中斷時仍可查閱已快取的資料</span>
                         </div>
                     </div>
                 </div>
 
                 <div>
                     <div class="flex flex-wrap gap-2 pt-4 border-t border-gray-100 mb-6">
-                        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-brand-50 text-brand-700 border border-brand-100">Web App</span>
-                        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-gray-50 text-gray-700 border border-gray-100">HTML5</span>
-                        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-gray-50 text-gray-700 border border-gray-100">Tailwind CSS</span>
-                        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-gray-50 text-gray-700 border border-gray-100">JavaScript</span>
+                        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-brand-50 text-brand-700 border border-brand-100">React 18</span>
+                        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-gray-50 text-gray-700 border border-gray-100">TypeScript</span>
+                        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-gray-50 text-gray-700 border border-gray-100">Vite</span>
+                        <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-gray-50 text-gray-700 border border-gray-100">Firebase</span>
                     </div>
 
                     <div class="flex gap-3">
@@ -149,7 +199,7 @@
                 </div>
             </div>
 
-            <!-- 專案 2：新創MBTI人格測試 -->
+            <!-- 專案 3：新創 MBTI 人格測試 -->
             <div class="bento-card p-8 flex flex-col justify-between">
                 <div>
                     <div class="flex items-start justify-between mb-5">
@@ -162,9 +212,9 @@
                         </span>
                     </div>
 
-                    <h3 class="text-2xl font-bold text-gray-900 mb-2">新創MBTI人格測試</h3>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">新創 MBTI 人格測試</h3>
                     <p class="text-sm text-gray-600 leading-relaxed mb-6">
-                        為淡江大學新創社量身打造的互動式 MBTI 人格特質測驗網頁。透過情境題庫引導使用者完成測驗，動態計算維度並給出符合新創特質的深度性格分析結果。
+                        我為淡江大學新創社設計了一組情境題。參加者完成測驗後，可以用個人特質卡和夥伴討論彼此的合作風格。
                     </p>
 
                     <div class="space-y-3 mb-6">
@@ -195,14 +245,11 @@
                         <a href="https://yanruray.github.io/Startup_Club_MBTI_Interactive/" target="_blank" class="flex-1 py-2.5 px-4 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-xs font-semibold flex items-center justify-center gap-2 transition-all shadow-sm">
                             <i class="fa-solid fa-arrow-up-right-from-square"></i> 前往網站
                         </a>
-                        <a href="https://github.com/yanruray/Startup_Club_MBTI_Interactive" target="_blank" class="py-2.5 px-4 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 text-xs font-semibold flex items-center justify-center gap-2 transition-all">
-                            <i class="fa-brands fa-github"></i> GitHub 倉庫
-                        </a>
                     </div>
                 </div>
             </div>
 
-            <!-- 專案 3：請假系統 -->
+            <!-- 專案 4：請假系統 -->
             <div class="bento-card p-8 flex flex-col justify-between">
                 <div>
                     <div class="flex items-start justify-between mb-5">
@@ -217,7 +264,7 @@
 
                     <h3 class="text-2xl font-bold text-gray-900 mb-2">請假系統</h3>
                     <p class="text-sm text-gray-600 leading-relaxed mb-6">
-                        專為組織內部差勤打造的線上請假審批流程系統。具備假別申請、假單狀態追蹤、簽核流審批機制，並完成獨立網域與伺服器自架部署。
+                        申請人可以線上填寫請假事由、附上證明並追蹤進度。審核人員則能在同一套系統完成簽核與查詢。
                     </p>
 
                     <div class="space-y-3 mb-6">
@@ -231,7 +278,7 @@
                         </div>
                         <div class="flex items-start gap-2.5 text-xs text-gray-600">
                             <i class="fa-solid fa-check text-blue-500 mt-0.5"></i>
-                            <span>自建伺服器與動態 DNS 域名解析 (`dpdns.org`) 實戰部署</span>
+                            <span>自建伺服器與動態 DNS 域名解析 （dpdns.org） 實戰部署</span>
                         </div>
                     </div>
                 </div>
@@ -248,14 +295,11 @@
                         <a href="http://leaverequest.yanru0418.dpdns.org/" target="_blank" class="flex-1 py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold flex items-center justify-center gap-2 transition-all shadow-sm">
                             <i class="fa-solid fa-arrow-up-right-from-square"></i> 前往網站
                         </a>
-                        <a href="https://github.com/yanruray/LeaveRequest" target="_blank" class="py-2.5 px-4 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 text-xs font-semibold flex items-center justify-center gap-2 transition-all">
-                            <i class="fa-brands fa-github"></i> GitHub 倉庫
-                        </a>
                     </div>
                 </div>
             </div>
 
-            <!-- 專案 4：Discord機器人 -->
+            <!-- 專案 5：Discord 機器人 -->
             <div class="bento-card p-8 flex flex-col justify-between">
                 <div>
                     <div class="flex items-start justify-between mb-5">
@@ -263,13 +307,13 @@
                             <i class="fa-solid fa-robot text-xl"></i>
                         </div>
                         <span class="px-3 py-1 text-xs font-bold rounded-full bg-indigo-50 text-indigo-600 border border-indigo-100">
-                            Bot 開源專案
+                            社群工具
                         </span>
                     </div>
 
-                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Discord機器人</h3>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Discord 機器人</h3>
                     <p class="text-sm text-gray-600 leading-relaxed mb-6">
-                        多功能 Discord 社群自動化與互動管理機器人。透過監聽事件與自訂指令提供聊天互動、實用工具查詢與伺服器自動化管理功能。
+                        社群成員可以在聊天頻道直接使用斜線指令查詢資訊。機器人也會根據訊息中的關鍵字自動回覆。
                     </p>
 
                     <div class="space-y-3 mb-6">
@@ -296,24 +340,6 @@
                         <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-gray-50 text-gray-700 border border-gray-100">Event-Driven</span>
                     </div>
 
-                    <div class="flex gap-3">
-                        <a href="https://github.com/yanruray/DiscordChat" target="_blank" class="w-full py-2.5 px-4 rounded-xl bg-gray-900 hover:bg-black text-white text-xs font-semibold flex items-center justify-center gap-2 transition-all shadow-sm">
-                            <i class="fa-brands fa-github"></i> 查看 GitHub 專案倉庫
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 底部返回首頁卡片 (佔滿全寬) -->
-            <div class="bento-card col-span-1 md:col-span-2 lg:col-span-2 p-6 group cursor-pointer relative overflow-hidden bg-gray-900 text-white flex items-center justify-center">
-                <a href="../index.html" class="absolute inset-0 z-10"></a>
-                <div class="absolute inset-0 bg-gradient-to-r from-gray-800 to-gray-900 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out"></div>
-                
-                <div class="relative z-10 flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:-translate-x-2 transition-transform duration-300">
-                        <i class="fa-solid fa-arrow-left"></i>
-                    </div>
-                    <span class="font-bold text-lg tracking-wide">返回個人主頁</span>
                 </div>
             </div>
 

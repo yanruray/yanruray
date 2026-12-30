@@ -29,10 +29,11 @@
 
 | 專案名稱 | 狀態 | 專案簡介 | 技術標籤 | 連結 |
 | :--- | :---: | :--- | :--- | :---: |
-| **校園資產管理系統** | 🟢 Live | 校園與組織設備資產清冊檢視、借調歸還追蹤與庫存狀態管理平台 | `HTML5` `Tailwind CSS` `JavaScript` | [網站](https://yanruray.github.io/SchoolAsset/) / [GitHub](https://github.com/yanruray/SchoolAsset) |
-| **新創 MBTI 人格測試** | 🟢 Live | 為淡江大學新創社量身打造的互動式 MBTI 測驗與性格特質視覺化分析 | `Interactive UI` `Tailwind CSS` `JavaScript` | [網站](https://yanruray.github.io/Startup_Club_MBTI_Interactive/) / [GitHub](https://github.com/yanruray/Startup_Club_MBTI_Interactive) |
-| **請假系統** | 🔵 Live | 組織內部差勤線上請假申請、狀態追蹤與簽核流審批系統（自建伺服器與動態 DNS 部署） | `Full Stack` `Self-Hosted` `Database` | [網站](http://leaverequest.yanru0418.dpdns.org/) / [GitHub](https://github.com/yanruray/LeaveRequest) |
-| **Discord 機器人** | 🟣 Open Source | 多功能 Discord 社群自動化與互動管理機器人，支援斜線指令與事件監聽回應 | `Discord API` `Chat Bot` `Automation` | [GitHub](https://github.com/yanruray/DiscordChat) |
+| **AirPlay Tools** | Windows | 同時接收最多四台 iPhone 或 iPad 的畫面並自動分割顯示 | C#、.NET 10、WPF | [GitHub](https://github.com/yanruray/airplay-tools) |
+| **校園資產管理系統** | 🟢 Live | 校園與組織設備資產清冊檢視、借調歸還追蹤與庫存狀態管理平台 | React、TypeScript、Vite、Firebase | [網站](https://yanruray.github.io/SchoolAsset/) / [GitHub](https://github.com/yanruray/SchoolAsset) |
+| **新創 MBTI 人格測試** | 🟢 Live | 為淡江大學新創社量身打造的互動式 MBTI 測驗與性格特質視覺化分析 | `Interactive UI` `Tailwind CSS` `JavaScript` | [網站](https://yanruray.github.io/Startup_Club_MBTI_Interactive/) |
+| **請假系統** | 🔵 Live | 組織內部差勤線上請假申請、狀態追蹤與簽核流審批系統（自建伺服器與動態 DNS 部署） | `Full Stack` `Self-Hosted` `Database` | [網站](http://leaverequest.yanru0418.dpdns.org/) |
+| **Discord 機器人** | 社群工具 | 多功能 Discord 社群自動化與互動管理機器人，支援斜線指令與事件監聽回應 | `Discord API` `Chat Bot` `Automation` | — |
 
 ### 3. 🧠 MBTI 人格特質分析 (`pages/mbti.html`)
 - **INFJ-T（提倡者 Advocate）專屬剖析**：以翠綠漸層主視覺呈現核心性格介紹。
